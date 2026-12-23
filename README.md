@@ -1,2 +1,3 @@
 # Text-Analyzer-and-Cipher-CPP-Project.
-This Repository contains a minimal C++ Project, that counts the vowels and all other punctuations.
+
+Built a lightweight C++ command line tool to analyze and transform user input in real time. Using a custom namespace to keep the logic clean, readable, and modular, the program takes any sentence and evaluates its total length, detects specific substring patterns, and breaks down character categories including vowels, consonants, digits, and punctuation. Beyond basic text analysis, it handles manual uppercase conversion and applies simple character substitution encryption to strip punctuation and encode key letters making it a practical exercise in core string manipulation and structured C++ design.
